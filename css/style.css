@@ -508,3 +508,16 @@ footer {
     font-size: 30px;
   }
 }
+
+/* Push profile image upward */
+.hero-image {
+  align-self: start;
+  margin-top: 20px;
+  transform: translateY(-40px);
+}
+
+/* Keep hover effect working nicely */
+.hero-image img:hover,
+.image-placeholder:hover {
+  transform: translateY(-40px) scale(1.05) rotate(2deg);
+}
